@@ -1,8 +1,12 @@
 # uni-info-eng-vocab-quiz
 
-講義「情報英語」の語彙テスト対策用Webアプリ。  
+講義「情報英語」の語彙テスト対策用Webアプリ (前期・後期対応)。  
 グループでの単語リスト作成のため、Googleスプレッドシートを使用している。  
 <https://v76nl.github.io/uni-info-eng-vocab-quiz/>
+
+- ポータル: `#/`
+- 前期: `#/spring`
+- 後期: `#/fall`
 
 ## 使い方
 
