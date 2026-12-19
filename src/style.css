@@ -53,6 +53,10 @@ body {
         color 0.3s ease;
 }
 
+body.is-portal {
+    padding-top: 0;
+}
+
 #app {
     text-align: center;
     max-width: 600px;
@@ -62,6 +66,71 @@ body {
     flex: 1;
     display: flex;
     flex-direction: column;
+}
+
+#term-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+#portal-container {
+    margin-top: auto;
+    margin-bottom: auto;
+    width: 100%;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 40px;
+}
+
+.portal-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 32px 0;
+    letter-spacing: 0.04em;
+}
+
+.portal-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.portal-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 22px;
+    background-color: var(--button-bg);
+    color: var(--text-color);
+    border: 1px solid var(--text-color);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.portal-link svg {
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+.portal-link:hover,
+.portal-link:focus-visible,
+.portal-link:active {
+    background-color: var(--accent-red);
+    color: #ffffff;
+    border-color: var(--accent-red);
+    font-weight: 700;
+}
+
+.portal-link:hover svg,
+.portal-link:focus-visible svg {
+    transform: translateX(4px);
 }
 
 /* コンテナを安全に上下中央配置する（画面が狭くはみ出す場合の上部見切れを防ぐ） */
@@ -108,6 +177,11 @@ button:active {
 
 #feedback.fade-out {
     opacity: 0;
+}
+
+.feedback-answer {
+    color: var(--accent-red);
+    font-weight: bold;
 }
 
 footer {
@@ -160,10 +234,31 @@ footer a:hover {
     left: 0;
     width: 100%;
     display: flex;
-    justify-content: space-around;
+    align-items: stretch;
     background-color: var(--gray-bg);
     border-bottom: 1px solid var(--text-color);
     z-index: 100;
+}
+
+.nav-home-btn {
+    width: 56px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-color);
+    text-decoration: none;
+    border-right: 1px solid var(--border-light);
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.nav-home-btn:hover,
+.nav-home-btn:focus-visible,
+.nav-home-btn:active {
+    background-color: var(--accent-red);
+    color: #ffffff;
 }
 
 .nav-btn {
